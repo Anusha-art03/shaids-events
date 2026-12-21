@@ -999,3 +999,32 @@ bottom: 45px !important;
 .detail-divider {
   margin: 16px 0 !important;
 }
+
+/* MOBILE — ARROW ONLY BACK BUTTON */
+@media (max-width: 700px) {
+  .timeline-back-button {
+    width: 42px !important;
+    height: 42px !important;
+    min-width: 42px !important;
+    padding: 0 !important;
+
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 0 !important;
+    letter-spacing: 0 !important;
+    line-height: 1 !important;
+  }
+
+  .timeline-back-button::first-letter {
+    font-size: 24px !important;
+  }
+}
+/* WORKSHOP DETAIL BACK BUTTON */
+.workshop-detail-page .timeline-back-button {
+  position: relative;
+  z-index: 9999;
+  pointer-events: auto;
+  cursor: pointer;
+}
