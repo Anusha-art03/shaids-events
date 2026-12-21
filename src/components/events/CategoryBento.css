@@ -1,0 +1,318 @@
+
+.bento-page {
+  min-height: 100vh;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 35px 5%;
+  background:
+    radial-gradient(circle at 15% 15%, rgba(112, 48, 140, 0.2), transparent 35%),
+    #160820;
+  color: #fff;
+  overflow: hidden;
+}
+
+.bento-back {
+  border: 1px solid rgba(213, 182, 109, 0.55);
+  background: transparent;
+  color: #d5b66d;
+  padding: 12px 20px;
+  font-size: 11px;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.bento-back:hover {
+  background: #d5b66d;
+  color: #160820;
+}
+
+.bento-header {
+  text-align: center;
+  padding: 65px 0 45px;
+}
+
+.bento-eyebrow {
+  color: #d5b66d;
+  font-size: 11px;
+  letter-spacing: 5px;
+}
+
+.bento-header h1 {
+  font-size: clamp(42px, 7vw, 85px);
+  font-weight: 700;
+  letter-spacing: 5px;
+  margin: 15px 0;
+}
+
+.bento-header p {
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.bento-grid {
+  width: 100%;
+  max-width: 1250px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 230px;
+  gap: 16px;
+}
+
+.bento-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 16px;
+  background: #2a1835;
+  isolation: isolate;
+}
+
+.bento-large {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.bento-small {
+  grid-column: span 1;
+  grid-row: span 1;
+}
+
+.bento-wide {
+  grid-column: span 2;
+  grid-row: span 1;
+}
+
+.bento-card img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.bento-card:hover img {
+  transform: scale(1.07);
+}
+
+.bento-overlay {
+  position: absolute;
+  inset: 0;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  background: linear-gradient(
+    to top,
+    rgba(12, 4, 20, 0.9),
+    rgba(12, 4, 20, 0.05) 75%
+  );
+}
+
+.bento-overlay span {
+  color: #d5b66d;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.bento-overlay h2 {
+  font-size: clamp(16px, 2vw, 24px);
+  margin: 8px 0 0;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 768px) {
+  .bento-page {
+    padding: 25px 5%;
+  }
+
+  .bento-header {
+    padding: 45px 0 30px;
+  }
+
+  .bento-grid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: 180px;
+    gap: 10px;
+  }
+
+  .bento-large {
+    grid-column: span 2;
+    grid-row: span 2;
+  }
+
+  .bento-wide {
+    grid-column: span 2;
+  }
+
+  .bento-overlay {
+    padding: 14px;
+  }
+}
+
+@media (max-width: 420px) {
+  .bento-grid {
+    grid-auto-rows: 145px;
+  }
+
+  .bento-large {
+    grid-row: span 2;
+  }
+
+  .bento-header h1 {
+    letter-spacing: 2px;
+  }
+}
+
+
+.bento-card video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+
+.bento-card video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.video-audio-btn {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  z-index: 5;
+  width: 42px;
+  height: 42px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.65);
+  color: white;
+  font-size: 19px;
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hackhive-rotate {
+  transform: rotate(-90deg);
+  object-fit: cover;
+}
+
+.hackhive-rotate {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: rotate(-90deg);
+}
+
+.hackhive-video-frame {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.hackhive-video-frame video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hackhive-video-frame video.hackhive-rotate {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  left: 50%;
+  top: 50%;
+  object-fit: contain;
+  transform: translate(-50%, -50%) rotate(-90deg) scale(1.7);
+}
+
+.bento-page h1 {
+  margin-bottom: 18px;
+}
+
+.bento-page .bento-subtitle {
+  margin-top: 0;
+  position: relative;
+  z-index: 2;
+}
+
+/* =========================================
+   BENTO HEADER — WORKSHOPS GOLDEN THEME
+========================================= */
+
+.bento-header {
+  text-align: center;
+  width: 100%;
+  padding: 45px 0 40px;
+}
+
+/* SHAIDS EVENTS */
+
+.bento-eyebrow {
+  display: block;
+  margin-bottom: 12px;
+
+  font-family: "Montserrat", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 5px;
+
+  color: #c9a45c;
+  text-transform: uppercase;
+}
+
+/* BEYOND BYTES / HACKIVE / MILESTONE */
+
+.bento-header h1 {
+  margin: 0 0 12px !important;
+
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(34px, 4.5vw, 56px);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+
+  background: linear-gradient(
+    110deg,
+    #b88b42,
+    #fff0bd,
+    #d5ad62,
+    #fff4d0,
+    #a77b35
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  filter: drop-shadow(
+    0 3px 12px rgba(201, 164, 92, 0.2)
+  );
+}
+
+/* SUBTITLE */
+
+.bento-header p {
+  margin: 0;
+
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 1.2px;
+  line-height: 1.7;
+
+  color: #d5c5a2;
+}
