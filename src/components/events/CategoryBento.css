@@ -335,3 +335,236 @@
     font-size: 24px;
   }
 }
+/* MOBILE BACK BUTTON — ARROW ONLY */
+@media (max-width: 700px) {
+  .events-categories .bento-back {
+    width: 42px;
+    height: 42px;
+    padding: 0;
+    gap: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0;
+    letter-spacing: 0;
+  }
+
+  .events-categories .bento-back::before {
+    content: "←";
+    font-size: 24px;
+    line-height: 1;
+  }
+}
+/* MOBILE — BACK BUTTON ARROW ONLY */
+@media (max-width: 700px) {
+  .bento-page .bento-back {
+    width: 42px;
+    height: 42px;
+    padding: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0;
+    letter-spacing: 0;
+  }
+
+  .bento-page .bento-back::before {
+    content: "←";
+    font-size: 24px;
+    line-height: 1;
+  }
+}
+/* MOBILE — ARROW ONLY, DESKTOP TEXT + ARROW */
+@media (max-width: 700px) {
+  .bento-page .bento-back {
+    width: 42px;
+    height: 42px;
+    padding: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0;
+    letter-spacing: 0;
+  }
+
+  .bento-page .bento-back::before {
+    content: "←";
+    font-size: 24px;
+    line-height: 1;
+  }
+}
+
+.bento-page .bento-back {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 20px;
+  border: 1px solid rgba(201, 164, 92, 0.7);
+  border-radius: 6px;
+  background: transparent;
+  color: #E9D5FF;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.bento-page .bento-back:hover {
+  background: rgba(201, 164, 92, 0.12);
+  border-color: #d5b66d;
+  color: #d5b66d;
+}
+
+@media (max-width: 700px) {
+  .bento-page .bento-back {
+    width: 42px;
+    height: 42px;
+    padding: 0;
+    gap: 0;
+    font-size: 0;
+    letter-spacing: 0;
+  }
+
+  .bento-page .bento-back::before {
+    content: "←";
+    font-size: 24px;
+    line-height: 1;
+  }
+}
+
+@media (min-width: 701px) {
+  .bento-page .bento-back {
+    position: fixed !important;
+    top: 100px !important;
+    left: 5% !important;
+    z-index: 99999 !important;
+  }
+}
+
+/* =========================================
+   BENTO BACK BUTTON
+========================================= */
+
+.bento-page .bento-back {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  padding: 12px 20px;
+
+  border: 1px solid rgba(201, 164, 92, 0.7);
+  border-radius: 6px;
+
+  background: transparent;
+  color: #E9D5FF;
+
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.bento-page .bento-back:hover {
+  background: rgba(201, 164, 92, 0.12);
+  border-color: #d5b66d;
+  color: #d5b66d;
+}
+
+/* DESKTOP POSITION */
+
+@media (min-width: 701px) {
+  .bento-page .bento-back {
+    position: fixed;
+    top: 100px;
+    left: 5%;
+    z-index: 99999;
+  }
+}
+
+/* MOBILE — ARROW ONLY */
+
+@media (max-width: 700px) {
+  .bento-page .bento-back {
+    width: 42px;
+    height: 42px;
+    padding: 0;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 0;
+    letter-spacing: 0;
+  }
+
+  .bento-page .bento-back::before {
+    content: "←";
+    font-size: 24px;
+    line-height: 1;
+  }
+}
+
+.hackhive-video-frame {
+  position: relative;
+}
+
+.video-audio-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 10;
+  padding: 8px 13px;
+  border: 1px solid rgba(213, 182, 109, 0.6);
+  border-radius: 5px;
+  background: rgba(17, 0, 35, 0.9);
+  color: #d5b66d;
+  font-size: 10px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.video-audio-btn:hover {
+  background: #d5b66d;
+  color: #110023;
+}
+
+.hackhive-video-frame {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+  background: #000;
+}
+
+.hackhive-video-frame video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.hackhive-video-frame {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  overflow: visible;
+  background: #000;
+}
+
+.hackhive-video-frame video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  position: relative;
+  z-index: 2;
+  pointer-events: auto;
+}

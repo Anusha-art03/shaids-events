@@ -1833,3 +1833,129 @@
   margin: 12px 0;
   text-shadow: 0 3px 20px rgba(0, 0, 0, 0.8);
 }
+
+
+/* =========================================
+   CAROUSEL FUNCTIONALITY + 100% VIEWPORT FIT
+   Overrides only: preserve the existing visual theme.
+========================================= */
+.events-categories {
+  min-height: 100svh;
+  height: auto;
+  justify-content: flex-start;
+  gap: clamp(12px, 2vh, 22px);
+  padding-top: clamp(22px, 4vh, 35px);
+  padding-bottom: clamp(18px, 3vh, 28px);
+}
+
+.events-heading {
+  flex: 0 0 auto;
+  margin-bottom: 0;
+}
+
+.events-showcase {
+  min-height: clamp(430px, 67vh, 590px);
+  height: clamp(430px, 67vh, 590px);
+  flex: 0 1 auto;
+  margin-top: 0;
+}
+
+.events-list {
+  height: clamp(330px, 49vh, 420px);
+}
+
+.event-row {
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+.event-row[aria-current="true"] {
+  cursor: pointer;
+}
+
+/* Keep the glass overlays from blocking card hit targets. */
+.showcase-glass {
+  pointer-events: none !important;
+}
+
+.slider-controls {
+  flex: 0 0 auto;
+  margin: 0 auto;
+}
+
+.events-footer {
+  flex: 0 0 auto;
+  margin-top: auto;
+}
+
+@media (min-width: 701px) and (max-height: 820px) {
+  .events-categories { gap: 10px; padding-top: 18px; padding-bottom: 16px; }
+  .events-heading h1 { font-size: clamp(34px, 4.2vw, 52px); }
+  .events-label { margin-bottom: 7px; }
+  .events-showcase { height: clamp(390px, 62vh, 500px); min-height: 390px; padding-top: 72px; padding-bottom: 18px; }
+  .events-list { height: clamp(300px, 46vh, 370px); }
+  .event-row { height: clamp(275px, 43vh, 330px); }
+  .events-year-toggle { top: 24px; }
+  .year-option { padding-top: 10px; padding-bottom: 10px; }
+  .slider-controls { margin-top: 2px; }
+  .events-footer { padding-top: 10px; }
+}
+
+@media (min-width: 701px) and (max-width: 1200px) {
+  .events-showcase { width: calc(100% - 2%); }
+  .event-row { width: min(280px, 29vw); }
+}
+
+@media (max-width: 700px) {
+  .events-categories { height: auto; min-height: calc(100svh - 14px); gap: 16px; }
+  .events-showcase { height: 500px; min-height: 500px; flex: 0 0 auto; }
+  .events-list { height: 390px; }
+  .event-row { pointer-events: auto; }
+  .events-footer { margin-top: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .event-row { transition-duration: 0.01ms !important; }
+}
+/* BACK BUTTON — MOBILE ARROW ONLY */
+@media (max-width: 700px) {
+  .events-categories .bento-back {
+    width: 42px;
+    height: 42px;
+    padding: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0;
+    letter-spacing: 0;
+  }
+
+  .events-categories .bento-back::before {
+    content: "←";
+    font-size: 24px;
+    line-height: 1;
+  }
+}
+/* MOBILE — ARROW ONLY NAVIGATION */
+@media (max-width: 700px) {
+  .slider-btn {
+    width: 42px;
+    height: 42px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0;
+    letter-spacing: 0;
+  }
+
+  .slider-btn:first-child::before {
+    content: "←";
+    font-size: 22px;
+  }
+
+  .slider-btn:last-child::before {
+    content: "→";
+    font-size: 22px;
+  }
+}

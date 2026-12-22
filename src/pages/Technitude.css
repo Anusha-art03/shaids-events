@@ -951,3 +951,197 @@
   margin: 20px auto 30px;
   object-fit: contain;
 }
+.bento-back {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 20px;
+  border: 1px solid rgba(201, 164, 92, 0.7);
+  border-radius: 6px;
+  background: transparent;
+  color: #E9D5FF;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.bento-back:hover {
+  background: rgba(201, 164, 92, 0.12);
+  border-color: #d5b66d;
+  color: #d5b66d;
+}
+/* =================================
+   BACK BUTTON — DESKTOP + MOBILE
+================================= */
+
+.bento-page .bento-back {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 20px;
+  border: 1px solid rgba(201, 164, 92, 0.7);
+  border-radius: 6px;
+  background: transparent;
+  color: #E9D5FF;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.bento-page .bento-back:hover {
+  background: rgba(201, 164, 92, 0.12);
+  border-color: #d5b66d;
+  color: #d5b66d;
+}
+
+/* MOBILE: ARROW ONLY */
+@media (max-width: 700px) {
+  .bento-page .bento-back {
+    width: 42px;
+    height: 42px;
+    padding: 0;
+    gap: 0;
+    font-size: 0;
+    letter-spacing: 0;
+  }
+
+  .bento-page .bento-back::before {
+    content: "←";
+    font-size: 24px;
+    line-height: 1;
+  }
+}
+
+/* =========================================
+   FINAL TECHNITUDE TOPBAR + BACK BUTTON
+========================================= */
+
+/* DESKTOP */
+.technitude-topbar {
+  position: relative;
+  z-index: 20;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 55px;
+
+  width: 100%;
+  padding: 25px 35px;
+  box-sizing: border-box;
+}
+
+.technitude-topbar .bento-back {
+  position: absolute !important;
+  top: 50%;
+  left: 30px;
+  transform: translateY(-50%);
+
+  z-index: 100;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  width: auto;
+  height: auto;
+  min-width: unset;
+
+  padding: 12px 20px;
+  margin: 0;
+
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  color: #E9D5FF;
+
+  background: rgba(15, 5, 28, 0.75);
+  border: 1px solid rgba(201, 164, 92, 0.7);
+  border-radius: 30px;
+}
+
+.technitude-topbar .bento-back:hover {
+  background: rgba(120, 65, 160, 0.25);
+  border-color: #d5b66d;
+  color: #d5b66d;
+}
+
+.technitude-heading-image {
+  width: 550px;
+  max-width: 70%;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  margin: 0;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .technitude-topbar {
+    justify-content: center;
+    gap: 10px;
+    padding: 15px 5px;
+  }
+
+  .technitude-topbar .bento-back {
+    position: static !important;
+    transform: none;
+
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+
+    padding: 0;
+    margin: 0;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 0;
+    letter-spacing: 0;
+    border-radius: 50%;
+  }
+
+  .technitude-topbar .bento-back::before {
+    content: "←";
+    font-size: 24px;
+    color: #d5b66d;
+    line-height: 1;
+  }
+
+  .technitude-heading-image {
+    width: 300px;
+    max-width: 70%;
+  }
+}
+@media (max-width: 600px) {
+  .technitude-topbar .bento-back {
+    position: static !important;
+    transform: none;
+    width: auto;
+    height: 38px;
+    min-width: 38px;
+    padding: 0 13px;
+    margin: 0;
+    border-radius: 8px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0;
+    letter-spacing: 0;
+  }
+
+  .technitude-topbar .bento-back::before {
+    content: "←";
+    font-size: 23px;
+    color: #d5b66d;
+    line-height: 1;
+  }
+}

@@ -12,13 +12,10 @@ const workshops = [
     folder: "DATA_ANALYTICS_SE",
     date: "09 JAN",
     year: "2026",
-
     title: {
       "2025-26": "EXPERT TALK ON AI HORIZONS",
       "2026-27": "DATA ANALYTICS SESSION FOR SE",
     },
-
-
     media: {
       "2025-26": [
         "https://ik.imagekit.io/igsnxowfs/events/2025-26/Screenshot%202026-12-20%20020309.png",
@@ -26,7 +23,6 @@ const workshops = [
         "https://ik.imagekit.io/igsnxowfs/events/2025-26/Screenshot%202026-12-20%20020329.png",
         "https://ik.imagekit.io/igsnxowfs/events/2025-26/Screenshot%202026-12-20%20020321.png",
       ],
-
       "2026-27": [
         "https://ik.imagekit.io/igsnxowfs/Events%202026/Big%20data/20260109_102019.jpg",
         "https://ik.imagekit.io/1d7r3royk/WORKSHOPS%202026%2027/Hands%20on%20Workshop%20_%20Advanced%20Data_Analysis%20and%20Visualization%20using%20Python%20&_Power%20BI.mp4?updatedAt=1797760501579",
@@ -43,20 +39,16 @@ const workshops = [
     folder: "ML_LECTURE_TE",
     date: "02 FEB",
     year: "2026",
-
     title: {
       "2025-26": "TokenTech: Blockchain and itS Applications",
       "2026-27": "ML LECTURE FOR TE",
     },
-
-
     media: {
       "2025-26": [
         "https://ik.imagekit.io/igsnxowfs/events/2025-26/Screenshot%202026-12-20%20015921.png",
         "https://ik.imagekit.io/pcx4ccivi/WORKSHOPS%202025%2026/TokenTech%20_%20Blockchain%20and%20its_applications%20(1).mp4",
         "https://ik.imagekit.io/igsnxowfs/events/2025-26/Screenshot%202026-12-20%20015843.png",
       ],
-
       "2026-27": [
         "https://ik.imagekit.io/igsnxowfs/Events%202026/ML_Lecture%2026/GMC02022026_112814.jpg?updatedAt=1797272546071",
         "https://ik.imagekit.io/1d7r3royk/WORKSHOPS%202026%2027/Mathematical%20Foundations%20for%20Machine_Learning.mp4?updatedAt=1797760498852",
@@ -74,14 +66,10 @@ const workshops = [
     folder: "AI_SPARK_2026",
     date: "02 APR",
     year: "2026",
-
     title: {
       "2025-26": "AI SPARK 2025",
       "2026-27": "AI SPARK 2026",
     },
-
-    
-
     media: {
       "2025-26": [
         "https://ik.imagekit.io/igsnxowfs/events/2025-26/Screenshot%202026-12-20%20013854.png",
@@ -89,7 +77,6 @@ const workshops = [
         "https://ik.imagekit.io/igsnxowfs/events/2025-26/Screenshot%202026-12-20%20013932.png",
         "https://ik.imagekit.io/igsnxowfs/events/2025-26/Screenshot%202026-12-20%20013906.png",
       ],
-
       "2026-27": [
         "https://ik.imagekit.io/igsnxowfs/Events%202026/Ai_Spark%2026/20260402_101947AMByGPSMapCamera.jpg?updatedAt=1797272504032",
         "https://ik.imagekit.io/1d7r3royk/WORKSHOPS%202026%2027/AI%20SPARK%202026.mp4?updatedAt=1797760501310",
@@ -110,21 +97,16 @@ const workshops = [
     folder: "BIG_DATA_ANALYTICS",
     date: "02 SEP",
     year: "2026",
-
     title: {
       "2025-26": "PROMPT ENGINEERING",
       "2026-27": "BE BIG DATA ANALYTICS LECTURE 2026",
     },
-
-  
-
     media: {
       "2025-26": [
         "https://ik.imagekit.io/igsnxowfs/events/2025-26/Screenshot%202026-12-20%20015523.png",
         "https://ik.imagekit.io/pcx4ccivi/WORKSHOPS%202025%2026/prompt%20engineering.mp4",
         "https://ik.imagekit.io/igsnxowfs/events/2025-26/Screenshot%202026-12-20%20015507.png",
       ],
-
       "2026-27": [
         "https://ik.imagekit.io/igsnxowfs/Events%202026/ai%20spark/20260902_21614PMByGPSMapCamera.jpg?updatedAt=1797705976931",
         "https://ik.imagekit.io/igsnxowfs/Events%202026/ai%20spark/20260902_23344PMByGPSMapCamera.jpg?updatedAt=1797705976385",
@@ -140,13 +122,10 @@ const workshops = [
     folder: "CLOUD_AWS_26",
     date: "30 SEP",
     year: "2026",
-
     title: {
       "2025-26": "GLOBAL EDGE : CRAFT YOUR FUTURE FROM CAMPUS TO CAREER",
       "2026-27": "CLOUD AWS 26",
     },
-
-
     media: {
       "2025-26": [
         "https://ik.imagekit.io/igsnxowfs/events/2025-26/Screenshot%202026-12-20%20021014.png",
@@ -154,7 +133,6 @@ const workshops = [
         "https://ik.imagekit.io/igsnxowfs/events/2025-26/Screenshot%202026-12-20%20020955.png",
         "https://ik.imagekit.io/igsnxowfs/events/2025-26/Screenshot%202026-12-20%20021023.png",
       ],
-
       "2026-27": [
         "https://ik.imagekit.io/igsnxowfs/Events%202026/Cloud_AWS%2026/20260930_112051AMByGPSMapCamera%20(3).jpg?updatedAt=1797272545590",
         "https://ik.imagekit.io/igsnxowfs/Events%202026/Cloud_AWS%2026/GMC30092026_111900%20(3).jpg?updatedAt=1797272549493",
@@ -171,24 +149,19 @@ const workshops = [
     folder: "TE_ARCHIVE_2026",
     date: "03 SEP",
     year: "2026",
-
     title: {
       "2025-26": "TE ARCHIVE",
       "2026-27": "TE ARCHIVE",
     },
-
-
     media: {
       "2025-26": [],
       "2026-27": [
         "https://ik.imagekit.io/igsnxowfs/Events%202026/TE%20archive/GMC03092026_122145%20(2).jpg?updatedAt=1797706392304",
         "https://ik.imagekit.io/pcx4ccivi/WORKSHOPS%202025%2026/Aspire%20amd%20Achieve%20career%20guidance%20and%20consultancy%20__%20_explorepage%20_dmce%20_fyp%20_viral%20_trending%20(1).mp4",
-       "https://ik.imagekit.io/igsnxowfs/Events%202026/TE%20archive/GMC03092026_131857%20(2).jpg?updatedAt=1797706394153",
-       "https://ik.imagekit.io/igsnxowfs/Events%202026/TE%20archive/GMC03092026_132129%20(2).jpg?updatedAt=1797706394127",
-       "https://ik.imagekit.io/igsnxowfs/Events%202026/TE%20archive/20260903_122142PMByGPSMapCamera%20(1).jpg?updatedAt=1797706393250",
-       "https://ik.imagekit.io/igsnxowfs/Events%202026/TE%20archive/GMC03092026_131704%20(2).jpg?updatedAt=1797706393168",
- 
- 
+        "https://ik.imagekit.io/igsnxowfs/Events%202026/TE%20archive/GMC03092026_131857%20(2).jpg?updatedAt=1797706394153",
+        "https://ik.imagekit.io/igsnxowfs/Events%202026/TE%20archive/GMC03092026_132129%20(2).jpg?updatedAt=1797706394127",
+        "https://ik.imagekit.io/igsnxowfs/Events%202026/TE%20archive/20260903_122142PMByGPSMapCamera%20(1).jpg?updatedAt=1797706393250",
+        "https://ik.imagekit.io/igsnxowfs/Events%202026/TE%20archive/GMC03092026_131704%20(2).jpg?updatedAt=1797706393168",
       ],
     },
   },
@@ -235,10 +208,18 @@ export default function EventTimeline({ selectedYear, onBack }) {
       <section className="workshop-detail-page">
 
         <button
+          type="button"
           className="timeline-back-button"
           onClick={() => setSelectedEvent(null)}
+          aria-label="Return to workshops timeline"
         >
-          ← RETURN TO TIMELINE
+          <span className="timeline-back-arrow" aria-hidden="true">
+            ←
+          </span>
+
+          <span className="timeline-back-label">
+            RETURN TO TIMELINE
+          </span>
         </button>
 
         <div className="workshop-detail-content">
@@ -274,60 +255,27 @@ export default function EventTimeline({ selectedYear, onBack }) {
                 >
 
                   {media.type === "video" ? (
-                    <div
-                      className="workshop-video-wrapper"
-                      style={{
-                        position: "relative",
-                        width: "100%",
-                        height: "100%",
-                        minHeight: "280px",
-                        overflow: "hidden",
-                      }}
-                    >
+
+                    <div className="workshop-video-wrapper">
+
                       <video
                         src={media.url}
-                        autoPlay
-                        muted={mutedVideos[media.url] !== false}
-                        loop
+                        controls
                         playsInline
                         preload="metadata"
-                        style={{
-                          display: "block",
-                          width: "100%",
-                          height: "100%",
-                          minHeight: "280px",
-                          objectFit: "cover",
-                        }}
+                        muted={mutedVideos[media.url] !== false}
                       />
 
-                      <button
-                        type="button"
-                        className="workshop-sound-toggle"
-                        onClick={(e) => {
-                          e.preventDefault();
-                          e.stopPropagation();
-
-                          setMutedVideos((prev) => ({
-                            ...prev,
-                            [media.url]: prev[media.url] === false,
-                          }));
-                        }}
-                      >
-                        <span className="sound-icon">
-                          {mutedVideos[media.url] === false ? "♫" : "♪"}
-                        </span>
-
-                        <span>
-                          {mutedVideos[media.url] === false ? "" : ""}
-                        </span>
-                      </button>
                     </div>
+
                   ) : (
+
                     <img
                       src={media.url}
                       alt={`${selectedEvent.title[selectedEvent.activeAcademicYear]} ${index + 1}`}
                       loading="lazy"
                     />
+
                   )}
 
                 </div>
@@ -358,10 +306,13 @@ export default function EventTimeline({ selectedYear, onBack }) {
     <section className="workshops-timeline">
 
       <button
-        className="technitude-back-button"
-        onClick={onBack}
+        type="button"
+        className="technitude-back-button workshops-explore-back"
+        onClick={() => onBack?.()}
+        aria-label="Back to explore events"
       >
-        <span>←</span> EXPLORE EVENTS
+        <span aria-hidden="true">←</span>
+        <span>EXPLORE EVENTS</span>
       </button>
 
       <div className="timeline-heading">
@@ -398,6 +349,7 @@ export default function EventTimeline({ selectedYear, onBack }) {
                   : true
               )
               .map((event, index) => (
+
                 <article
                   className={`timeline-event ${
                     index % 2 === 0 ? "above" : "below"
@@ -432,14 +384,20 @@ export default function EventTimeline({ selectedYear, onBack }) {
                   </button>
 
                   <span className="timeline-date">
+
                     {selectedYear === "2025-26" ? (
+
                       <small>2025</small>
+
                     ) : (
+
                       <>
                         {event.date}
                         <small>2026</small>
                       </>
+
                     )}
+
                   </span>
 
                   <div className="timeline-connector">
@@ -447,6 +405,7 @@ export default function EventTimeline({ selectedYear, onBack }) {
                   </div>
 
                 </article>
+
               ))}
 
           </div>
