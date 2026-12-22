@@ -100,7 +100,7 @@ const categories = [
       ],
 
       "2025-26": [
-        "https://ik.imagekit.io/pcx4ccivi/20260202_140426%20(1).jpg",
+        "https://ik.imagekit.io/pcx4ccivi/20260202_140426%20(1).jpg?updatedAt=1797949570499",
       ],
     },
   },
