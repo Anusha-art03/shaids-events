@@ -155,61 +155,87 @@ export default function EventsCategories({ onSelectCategory }) {
   }, []);
 
   // ANIMATE CAROUSEL — linear order, no circular wrapping
-  const animateToIndex = useCallback((targetIndex, instant = false) => {
-    const gallery = galleryRef.current;
-    if (!gallery) return;
+ 
+const animateToIndex = useCallback((targetIndex, instant = false) => {
+  const gallery = galleryRef.current;
+  if (!gallery) return;
 
-    const cards = gsap.utils.toArray(gallery.querySelectorAll(".event-row"));
-    if (!cards.length) return;
+  const cards = gsap.utils.toArray(
+    gallery.querySelectorAll(".event-row")
+  );
 
-    const width = window.innerWidth;
-    const isMobile = width <= 700;
-    const isTablet = width <= 1000 && width > 700;
-    const slots = getCurvedSlots(isTablet, isMobile);
+  if (!cards.length) return;
 
-    cards.forEach((card, index) => {
-      const offset = index - targetIndex;
-      const slot = slots[offset + 2];
-      const visible = Boolean(slot);
-      const safeSlot = slot || {
-        x: offset < 0 ? -Math.max(width, 900) : Math.max(width, 900),
-        z: 0,
-        rotateY: 0,
-        scale: 0.82,
-        opacity: 0,
-        zIndex: 0,
-      };
+  const width = window.innerWidth;
+  const isMobile = width <= 700;
+  const isTablet = width <= 1000 && width > 700;
 
-      const position = {
-        xPercent: -50,
-        yPercent: -50,
-        x: safeSlot.x,
-        y: 0,
-        z: safeSlot.z,
-        rotateY: safeSlot.rotateY,
-        scale: safeSlot.scale,
-        opacity: visible ? safeSlot.opacity : 0,
-        zIndex: safeSlot.zIndex,
-        pointerEvents: visible ? "auto" : "none",
-      };
+  const slots = getCurvedSlots(isTablet, isMobile);
 
-      gsap.killTweensOf(card);
-      if (instant) {
-        gsap.set(card, position);
-      } else {
-        gsap.to(card, {
-          ...position,
-          duration: 0.5,
-          ease: "power3.out",
-          overwrite: true,
-        });
+  cards.forEach((card, index) => {
+    let offset = index - targetIndex;
+
+    // Circular positioning on desktop and tablet only
+    if (!isMobile) {
+      const total = cards.length;
+
+      if (offset > total / 2) {
+        offset -= total;
       }
-    });
 
-    prevIndexRef.current = targetIndex;
-    activeIndexRef.current = targetIndex;
-    setActiveIndex((current) => current === targetIndex ? current : targetIndex);
-  }, []);
+      if (offset < -total / 2) {
+        offset += total;
+      }
+    }
+
+    const slot = slots[offset + 2];
+    const visible = Boolean(slot);
+
+    const safeSlot = slot || {
+      x: offset < 0
+        ? -Math.max(width, 900)
+        : Math.max(width, 900),
+      z: 0,
+      rotateY: 0,
+      scale: 0.82,
+      opacity: 0,
+      zIndex: 0,
+    };
+
+    const position = {
+      xPercent: -50,
+      yPercent: -50,
+      x: safeSlot.x,
+      y: 0,
+      z: safeSlot.z,
+      rotateY: safeSlot.rotateY,
+      scale: safeSlot.scale,
+      opacity: visible ? safeSlot.opacity : 0,
+      zIndex: safeSlot.zIndex,
+      pointerEvents: visible ? "auto" : "none",
+    };
+
+    gsap.killTweensOf(card);
+
+    if (instant) {
+      gsap.set(card, position);
+    } else {
+      gsap.to(card, {
+        ...position,
+        duration: 0.5,
+        ease: "power3.out",
+        overwrite: true,
+      });
+    }
+  });
+
+  prevIndexRef.current = targetIndex;
+  activeIndexRef.current = targetIndex;
+
+  setActiveIndex((current) =>
+    current === targetIndex ? current : targetIndex
+  );
+}, []);
 
   // NAVIGATION — buttons and side-card clicks share this path
   const goToIndex = useCallback((index) => {
@@ -237,40 +263,110 @@ export default function EventsCategories({ onSelectCategory }) {
 
     const mm = gsap.matchMedia();
 
-    mm.add("(min-width: 701px)", () => {
-      const total = categories.length;
-      const transitions = total - 1;
-      animateToIndex(activeIndexRef.current, true);
+   
+mm.add("(min-width: 701px)", () => {
+  const total = categories.length;
+  const transitions = total - 1;
 
-      const st = ScrollTrigger.create({
-        trigger: section,
-        start: "top top",
-        end: () => `+=${transitions * 500}`,
-        pin: true,
-        pinSpacing: true,
-        anticipatePin: 1,
-        invalidateOnRefresh: true,
-        onUpdate: (self) => {
-          const index = Math.max(0, Math.min(total - 1,
-            Math.round(self.progress * transitions)));
-          if (index !== activeIndexRef.current) animateToIndex(index);
-        },
-      });
+  // Scroll distance for all 4 card transitions
+  const carouselScroll = transitions * 500;
 
-      stRef.current = st;
-      const refreshId = requestAnimationFrame(() => ScrollTrigger.refresh());
+  // Extra scroll distance to hold the final card and show footer
+  const finalHold = 500;
 
-      return () => {
-        cancelAnimationFrame(refreshId);
-        st.kill();
-        stRef.current = null;
-      };
-    });
+  animateToIndex(activeIndexRef.current, true);
 
-    mm.add("(max-width: 700px)", () => {
-      stRef.current = null;
-      animateToIndex(activeIndexRef.current, true);
-    });
+  const st = ScrollTrigger.create({
+    trigger: section,
+  start: "top top+=85",
+    end: () => `+=${carouselScroll + finalHold}`,
+
+    pin: true,
+    pinSpacing: true,
+    anticipatePin: 1,
+    invalidateOnRefresh: true,
+
+    onUpdate: (self) => {
+      const carouselProgress = Math.min(
+        1,
+        (self.progress * (carouselScroll + finalHold)) /
+          carouselScroll
+      );
+
+      const index = Math.max(
+        0,
+        Math.min(
+          total - 1,
+          Math.round(carouselProgress * transitions)
+        )
+      );
+
+      if (index !== activeIndexRef.current) {
+        animateToIndex(index);
+      }
+    },
+  });
+
+  stRef.current = st;
+
+  const refreshId = requestAnimationFrame(() => {
+    ScrollTrigger.refresh();
+  });
+
+  return () => {
+    cancelAnimationFrame(refreshId);
+    st.kill();
+    stRef.current = null;
+  };
+});
+
+   
+mm.add("(max-width: 700px)", () => {
+  const total = categories.length;
+  const transitions = total - 1;
+  const carouselScroll = transitions * 400;
+  const finalHold = 350;
+
+  animateToIndex(activeIndexRef.current, true);
+
+  const st = ScrollTrigger.create({
+    trigger: section,
+    start: "top top",
+    end: () => `+=${carouselScroll + finalHold}`,
+    pin: true,
+    pinSpacing: true,
+    anticipatePin: 1,
+    invalidateOnRefresh: true,
+
+    onUpdate: (self) => {
+      const progress = Math.min(
+        1,
+        (self.progress * (carouselScroll + finalHold)) /
+          carouselScroll
+      );
+
+      const index = Math.max(
+        0,
+        Math.min(
+          total - 1,
+          Math.round(progress * transitions)
+        )
+      );
+
+      if (index !== activeIndexRef.current) {
+        animateToIndex(index);
+      }
+    },
+  });
+
+  stRef.current = st;
+
+  return () => {
+    st.kill();
+    stRef.current = null;
+  };
+});
+
 
     return () => {
       mm.revert();
@@ -494,11 +590,14 @@ export default function EventsCategories({ onSelectCategory }) {
       </div>
 
       {/* FOOTER */}
-
-      <div className="events-footer">
-        <span>SCROLL OR CLICK TO EXPLORE</span>
-        <span>SHAIDS • AI & DS DEPARTMENT</span>
-      </div>
+<div
+  className={`events-footer ${
+    activeIndex === categories.length - 1 ? "is-visible" : ""
+  }`}
+>
+  <span>SCROLL OR CLICK TO EXPLORE</span>
+  <span>SHAIDS • AI & DS DEPARTMENT</span>
+</div>
 
     </section>
   );
