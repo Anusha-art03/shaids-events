@@ -1959,3 +1959,35 @@
     font-size: 22px;
   }
 }
+/* FORCE GLASS BLUR — PRODUCTION FIX */
+
+.events-showcase {
+  position: relative;
+  isolation: isolate;
+  transform: translateZ(0);
+  -webkit-transform: translateZ(0);
+}
+
+.showcase-glass {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+
+  width: clamp(70px, 9vw, 135px);
+
+  z-index: 20;
+  pointer-events: none;
+
+  background-color: rgba(255, 255, 255, 0.025);
+
+  -webkit-backdrop-filter: blur(12px) saturate(140%);
+  backdrop-filter: blur(12px) saturate(140%);
+}
+
+.showcase-glass-left {
+  left: 0;
+}
+
+.showcase-glass-right {
+  right: 0;
+}
