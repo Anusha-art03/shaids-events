@@ -100,7 +100,7 @@ const categories = [
       ],
 
       "2025-26": [
-        "https://ik.imagekit.io/1d7r3royk/HackHive%202025/20250327_174310.jpg?updatedAt=1769518313817",
+        "https://ik.imagekit.io/pcx4ccivi/20260202_140426%20(1).jpg",
       ],
     },
   },
