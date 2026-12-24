@@ -1991,3 +1991,118 @@
 .showcase-glass-right {
   right: 0;
 }
+
+/* SHAIDS — WHITE DYNAMIC TEXT */
+.events-heading h1 {
+  background: linear-gradient(
+    120deg,
+    #ffffff,
+    #b9b9c5,
+    #ffffff,
+    #e8e8f0,
+    #ffffff
+  ) !important;
+
+  background-size: 220% auto !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+
+  filter: none !important;
+  text-shadow: none !important;
+
+  animation: shaidsEventsShimmer 6s linear infinite;
+}
+
+/* EVENTS — YELLOW DYNAMIC TEXT */
+.events-heading h1 span {
+  background: linear-gradient(
+    120deg,
+    #d5b66d,
+    #f5d98b,
+    #fff5ce,
+    #e8c66e,
+    #c9a45c,
+    #d5b66d
+  ) !important;
+
+  background-size: 220% auto !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+
+  filter: none !important;
+  text-shadow: none !important;
+
+  animation: shaidsEventsShimmer 6s linear infinite;
+}
+
+@keyframes shaidsEventsShimmer {
+  0% {
+    background-position: 200% center;
+  }
+  100% {
+    background-position: -200% center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .events-heading h1,
+  .events-heading h1 span {
+    animation: none;
+  }
+}
+
+/* =========================================
+   ALL EVENT CARDS — INSET GOLD BORDER
+========================================= */
+
+.events-list .event-row::after {
+  content: "";
+  position: absolute;
+
+  /* Card ke outer margin se andar */
+  inset: 6px;
+
+  /* Thin golden outline */
+  border: 1px solid rgba(212, 162, 255, 0.774);
+
+  /* Rounded inner corners */
+  border-radius: 16px;
+
+  /* Image aur shade ke upar */
+  z-index: 10;
+
+  /* Click aur carousel disturb nahi honge */
+  pointer-events: none;
+
+  /* NO GLOW */
+  box-shadow: none !important;
+  filter: none !important;
+
+  transition: border-color 0.3s ease;
+}
+
+/* Hover par sirf border bright hoga */
+.events-list .event-row:hover::after {
+  border-color: #fef1ce;
+}
+
+/* Keep card corners rounded even on hover */
+.events-categories .event-row,
+.events-categories .event-row:hover {
+  border-radius: 24px !important;
+  overflow: hidden !important;
+}
+
+.events-categories .event-row .event-image,
+.events-categories .event-row:hover .event-image {
+  border-radius: 24px !important;
+  overflow: hidden !important;
+}
+
+/* Maintain inner border curve on hover */
+.events-categories .event-row::after,
+.events-categories .event-row:hover::after {
+  border-radius: 16px !important;
+}

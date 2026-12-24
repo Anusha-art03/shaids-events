@@ -333,3 +333,72 @@
 
   transition: background 0.35s ease, box-shadow 0.35s ease;
 }
+
+/* =====================================
+   MOBILE NAVBAR & HAMBURGER MENU FIX
+===================================== */
+
+@media (max-width: 768px) {
+
+  .main-navbar {
+    width: calc(100% - 24px);
+    max-width: calc(100% - 24px);
+    height: 52px;
+    margin: 10px auto 0;
+    padding: 0 4%;
+    top: 10px;
+    z-index: 2000;
+    overflow: visible;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+
+    top: calc(100% + 8px);
+    left: 0;
+    right: 0;
+
+    width: 100%;
+    box-sizing: border-box;
+
+    /* IMPORTANT: remove desktop centering */
+    transform: none;
+
+    margin: 0;
+    padding: 22px 20px;
+
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+
+    background: rgba(35, 12, 55, 0.98);
+    backdrop-filter: blur(26px);
+    -webkit-backdrop-filter: blur(26px);
+
+    border: 1px solid rgba(201, 184, 240, 0.22);
+    border-radius: 14px;
+
+    z-index: 2001;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links li {
+    width: 100%;
+  }
+
+  .nav-links a {
+    display: block;
+    font-size: 12px;
+  }
+
+  .nav-menu {
+    display: block;
+    position: relative;
+    z-index: 2002;
+    flex-shrink: 0;
+  }
+}

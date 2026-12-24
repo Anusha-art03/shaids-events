@@ -1,4 +1,3 @@
-
 import React, { useState } from "react";
 
 import Navbar from "../components/Navbar";
@@ -15,11 +14,18 @@ import "./Technitude.css";
 
 export default function Events() {
   const [selectedCategory, setSelectedCategory] = useState(null);
-  const [selectedYear, setSelectedYear] = useState("2026-27");
+
+  // Default academic year
+  const [selectedYear, setSelectedYear] = useState("2025-26");
 
   const handleSelectCategory = (category, year) => {
     setSelectedCategory(category);
-    setSelectedYear(year || "2026-27");
+
+    // Agar category se year aaye tabhi update karo
+    // Otherwise existing selected year retain karo
+    if (year) {
+      setSelectedYear(year);
+    }
   };
 
   const handleBackToCategories = () => {
@@ -33,22 +39,27 @@ export default function Events() {
       <main className="events-page">
         {!selectedCategory ? (
           <EventsCategories
+            selectedYear={selectedYear}
+            setSelectedYear={setSelectedYear}
             onSelectCategory={handleSelectCategory}
           />
-       ) : selectedCategory === "workshops" ? (
-  <EventTimeline
-  selectedYear={selectedYear}
-  onBack={handleBackToCategories}
-/>
+        ) : selectedCategory === "workshops" ? (
+          <EventTimeline
+            selectedYear={selectedYear}
+            setSelectedYear={setSelectedYear}
+            onBack={handleBackToCategories}
+          />
         ) : selectedCategory === "technitude" ? (
           <Technitude
             selectedYear={selectedYear}
+            setSelectedYear={setSelectedYear}
             onBack={handleBackToCategories}
           />
         ) : (
           <CategoryBento
             category={selectedCategory}
             selectedYear={selectedYear}
+            setSelectedYear={setSelectedYear}
             onBack={handleBackToCategories}
           />
         )}

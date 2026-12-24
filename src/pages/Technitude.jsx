@@ -71,20 +71,7 @@ const technitudeData = {
         image:
           "https://ik.imagekit.io/1d7r3royk/technitude/WhatsApp%20Video%202026-12-18%20at%2010.49.41%20PM.mp4?updatedAt=1797759133245",
       },
-      {
-        id: 9,
-        size: "small",
-        title: "The Experience",
-        image:
-          "https://ik.imagekit.io/pcx4ccivi/b4e4c336-14ef-4c25-b27c-617611579fd5%20(1).mp4",
-      },
-      {
-        id: 10,
-        size: "small",
-        title: "The Experience",
-        image:
-          "https://ik.imagekit.io/pcx4ccivi/IMG_2762.PNG",
-      },
+     
     ],
 
     "2025-26": [

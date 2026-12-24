@@ -117,54 +117,54 @@ const workshops = [
     },
   },
 
-  {
-    number: "05",
-    folder: "CLOUD_AWS_26",
-    date: "30 SEP",
-    year: "2026",
-    title: {
-      "2025-26": "GLOBAL EDGE : CRAFT YOUR FUTURE FROM CAMPUS TO CAREER",
-      "2026-27": "CLOUD AWS 26",
-    },
-    media: {
-      "2025-26": [
-        "https://ik.imagekit.io/igsnxowfs/events/2025-26/Screenshot%202026-12-20%20021014.png",
-        "https://ik.imagekit.io/pcx4ccivi/WORKSHOPS%202025%2026/Global%20Edge%20_%20Craft%20your%20future%20from_campus%20to%20career.mp4",
-        "https://ik.imagekit.io/igsnxowfs/events/2025-26/Screenshot%202026-12-20%20020955.png",
-        "https://ik.imagekit.io/igsnxowfs/events/2025-26/Screenshot%202026-12-20%20021023.png",
-      ],
-      "2026-27": [
-        "https://ik.imagekit.io/igsnxowfs/Events%202026/Cloud_AWS%2026/20260930_112051AMByGPSMapCamera%20(3).jpg?updatedAt=1797272545590",
-        "https://ik.imagekit.io/igsnxowfs/Events%202026/Cloud_AWS%2026/GMC30092026_111900%20(3).jpg?updatedAt=1797272549493",
-        "https://ik.imagekit.io/igsnxowfs/Events%202026/Cloud_AWS%2026/20260930_112623AMByGPSMapCamera%20(3).jpg?updatedAt=1797272544691",
-        "https://ik.imagekit.io/igsnxowfs/Events%202026/Cloud_AWS%2026/GMC30092026_111938%20(3).jpg?updatedAt=1797272550464",
-        "https://ik.imagekit.io/igsnxowfs/Events%202026/Cloud_AWS%2026/IMG_4802%20(3).JPG?updatedAt=1797272525558",
-        "https://ik.imagekit.io/igsnxowfs/Events%202026/Cloud_AWS%2026/20260930_120825PMByGPSMapCamera%20(3).jpg?updatedAt=1797272548927",
-      ],
-    },
+ {
+  number: "05",
+  folder: "TE_ARCHIVE_2026",
+  date: "03 SEP",
+  year: "2026",
+  title: {
+    "2025-26": "TE ARCHIVE",
+    "2026-27": "TE ARCHIVE",
   },
+  media: {
+    "2025-26": [],
+    "2026-27": [
+      "https://ik.imagekit.io/igsnxowfs/Events%202026/TE%20archive/GMC03092026_122145%20(2).jpg?updatedAt=1797706392304",
+      "https://ik.imagekit.io/pcx4ccivi/WORKSHOPS%202025%2026/Aspire%20amd%20Achieve%20career%20guidance%20and%20consultancy%20__%20_explorepage%20_dmce%20_fyp%20_viral%20_trending%20(1).mp4",
+      "https://ik.imagekit.io/igsnxowfs/Events%202026/TE%20archive/GMC03092026_131857%20(2).jpg?updatedAt=1797706394153",
+      "https://ik.imagekit.io/igsnxowfs/Events%202026/TE%20archive/GMC03092026_132129%20(2).jpg?updatedAt=1797706394127",
+      "https://ik.imagekit.io/igsnxowfs/Events%202026/TE%20archive/20260903_122142PMByGPSMapCamera%20(1).jpg?updatedAt=1797706393250",
+      "https://ik.imagekit.io/igsnxowfs/Events%202026/TE%20archive/GMC03092026_131704%20(2).jpg?updatedAt=1797706393168",
+    ],
+  },
+},
 
-  {
-    number: "06",
-    folder: "TE_ARCHIVE_2026",
-    date: "03 SEP",
-    year: "2026",
-    title: {
-      "2025-26": "TE ARCHIVE",
-      "2026-27": "TE ARCHIVE",
-    },
-    media: {
-      "2025-26": [],
-      "2026-27": [
-        "https://ik.imagekit.io/igsnxowfs/Events%202026/TE%20archive/GMC03092026_122145%20(2).jpg?updatedAt=1797706392304",
-        "https://ik.imagekit.io/pcx4ccivi/WORKSHOPS%202025%2026/Aspire%20amd%20Achieve%20career%20guidance%20and%20consultancy%20__%20_explorepage%20_dmce%20_fyp%20_viral%20_trending%20(1).mp4",
-        "https://ik.imagekit.io/igsnxowfs/Events%202026/TE%20archive/GMC03092026_131857%20(2).jpg?updatedAt=1797706394153",
-        "https://ik.imagekit.io/igsnxowfs/Events%202026/TE%20archive/GMC03092026_132129%20(2).jpg?updatedAt=1797706394127",
-        "https://ik.imagekit.io/igsnxowfs/Events%202026/TE%20archive/20260903_122142PMByGPSMapCamera%20(1).jpg?updatedAt=1797706393250",
-        "https://ik.imagekit.io/igsnxowfs/Events%202026/TE%20archive/GMC03092026_131704%20(2).jpg?updatedAt=1797706393168",
-      ],
-    },
+{
+  number: "06",
+  folder: "CLOUD_AWS_26",
+  date: "30 SEP",
+  year: "2026",
+  title: {
+    "2025-26": "GLOBAL EDGE : CRAFT YOUR FUTURE FROM CAMPUS TO CAREER",
+    "2026-27": "CLOUD AWS 26",
   },
+  media: {
+    "2025-26": [
+      "https://ik.imagekit.io/igsnxowfs/events/2025-26/Screenshot%202026-12-20%20021014.png",
+      "https://ik.imagekit.io/pcx4ccivi/WORKSHOPS%202025%2026/Global%20Edge%20_%20Craft%20your%20future%20from_campus%20to%20career.mp4",
+      "https://ik.imagekit.io/igsnxowfs/events/2025-26/Screenshot%202026-12-20%20020955.png",
+      "https://ik.imagekit.io/igsnxowfs/events/2025-26/Screenshot%202026-12-20%20021023.png",
+    ],
+    "2026-27": [
+      "https://ik.imagekit.io/igsnxowfs/Events%202026/Cloud_AWS%2026/20260930_112051AMByGPSMapCamera%20(3).jpg?updatedAt=1797272545590",
+      "https://ik.imagekit.io/igsnxowfs/Events%202026/Cloud_AWS%2026/GMC30092026_111900%20(3).jpg?updatedAt=1797272549493",
+      "https://ik.imagekit.io/igsnxowfs/Events%202026/Cloud_AWS%2026/20260930_112623AMByGPSMapCamera%20(3).jpg?updatedAt=1797272544691",
+      "https://ik.imagekit.io/igsnxowfs/Events%202026/Cloud_AWS%2026/GMC30092026_111938%20(3).jpg?updatedAt=1797272550464",
+      "https://ik.imagekit.io/igsnxowfs/Events%202026/Cloud_AWS%2026/IMG_4802%20(3).JPG?updatedAt=1797272525558",
+      "https://ik.imagekit.io/igsnxowfs/Events%202026/Cloud_AWS%2026/20260930_120825PMByGPSMapCamera%20(3).jpg?updatedAt=1797272548927",
+    ],
+  },
+},
 ];
 
 // ======================================
@@ -190,7 +190,10 @@ const getWorkshopMedia = (event, academicYear) => {
 // WORKSHOPS TIMELINE
 // ======================================
 
-export default function EventTimeline({ selectedYear, onBack }) {
+export default function EventTimeline({
+  selectedYear = "2025-26",
+  onBack,
+}) {
   const [selectedEvent, setSelectedEvent] = useState(null);
   const [mutedVideos, setMutedVideos] = useState({});
 

@@ -1317,3 +1317,71 @@ bottom: 45px !important;
   display: block;
   object-fit: contain;
 }
+
+/* =========================================
+   SHAiDS — FIX VERTICAL TIMELINE CONNECTORS
+   FINAL OVERRIDE
+========================================= */
+
+/* Base connector */
+.workshops-timeline .timeline-event .timeline-connector {
+  display: block !important;
+  visibility: visible !important;
+
+  position: absolute !important;
+  left: 50% !important;
+  width: 2px !important;
+
+  z-index: 1 !important;
+  transform: translateX(-50%) !important;
+
+  opacity: 1 !important;
+
+  background: linear-gradient(
+    180deg,
+    rgba(196, 181, 253, 0.20),
+    rgba(216, 180, 254, 0.70)
+  ) !important;
+}
+
+/* =========================================
+   UPPER CARD
+   Connector only between card and axis
+========================================= */
+
+.workshops-timeline .timeline-event.above .timeline-connector {
+  top: auto !important;
+  bottom: 50% !important;
+  height: 45px !important;
+}
+
+/* =========================================
+   LOWER CARD
+   Connector only between axis and card
+========================================= */
+
+.workshops-timeline .timeline-event.below .timeline-connector {
+  top: 50% !important;
+  bottom: auto !important;
+  height: 45px !important;
+}
+
+/* =========================================
+   KEEP CARDS ABOVE CONNECTORS
+========================================= */
+
+.workshops-timeline .timeline-card {
+  z-index: 3 !important;
+}
+
+/* Keep horizontal timeline */
+.workshops-timeline .timeline-track::before {
+  display: block !important;
+  visibility: visible !important;
+}
+
+/* Keep glowing circular markers */
+.workshops-timeline .timeline-event::after {
+  display: block !important;
+  visibility: visible !important;
+}

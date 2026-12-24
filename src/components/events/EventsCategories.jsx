@@ -45,11 +45,11 @@ const categories = [
 
     yearImages: {
       "2026-27": [
-       
+       "https://ik.imagekit.io/1d7r3royk/MILESTONE%202025%2026/_10A3213.JPG?updatedAt=1797777382204",
       ],
 
       "2025-26": [
-        "https://ik.imagekit.io/1d7r3royk/MILESTONE%202025%2026/_10A3218.JPG?updatedAt=1797777383799",
+        "https://ik.imagekit.io/1d7r3royk/MILESTONE%202025%2026/_10A3770.JPG?updatedAt=1797834162248",
       ],
     },
   },
@@ -96,7 +96,7 @@ const categories = [
 
     yearImages: {
       "2026-27": [
-        "YOUR_HACKIVE_2026_IMAGE_URL",
+        "https://ik.imagekit.io/1d7r3royk/HackHive%202026/image_12009e5f.jpg",
       ],
 
       "2025-26": [
@@ -132,7 +132,11 @@ const getCurvedSlots = (isTablet, isMobile) => {
   ];
 };
 
-export default function EventsCategories({ onSelectCategory }) {
+export default function EventsCategories({
+  onSelectCategory,
+  selectedYear,
+  setSelectedYear,
+}) {
   const sectionRef = useRef(null);
   const galleryRef = useRef(null);
   const stRef = useRef(null);
@@ -145,8 +149,8 @@ export default function EventsCategories({ onSelectCategory }) {
   const suppressClickRef = useRef(false);
   const clickResetRef = useRef(null);
 
-  const [activeIndex, setActiveIndex] = useState(0);
-  const [activeYear, setActiveYear] = useState("2026-27");
+ const [activeIndex, setActiveIndex] = useState(0);
+const activeYear = selectedYear;
 
   useEffect(() => {
     return () => {
@@ -376,20 +380,23 @@ mm.add("(max-width: 700px)", () => {
 
   // RESET CAROUSEL WHEN YEAR CHANGES
 
-  const handleYearChange = (year) => {
-    setActiveYear(year);
+const handleYearChange = (year) => {
+  setSelectedYear(year);
 
-    activeIndexRef.current = 0;
-    prevIndexRef.current = 0;
+  activeIndexRef.current = 0;
+  prevIndexRef.current = 0;
 
-    // Keep the pinned scroll position aligned with the first card.
-    const st = stRef.current;
-    if (st && window.innerWidth > 700) {
-      window.scrollTo({ top: st.start, behavior: "auto" });
-    }
+  const st = stRef.current;
 
-    animateToIndex(0, true);
-  };
+  if (st) {
+    window.scrollTo({
+      top: st.start,
+      behavior: "auto",
+    });
+  }
+
+  animateToIndex(0, true);
+};
 
   // DRAG HANDLERS
 
@@ -460,8 +467,7 @@ mm.add("(max-width: 700px)", () => {
       {/* HEADING */}
 
       <div className="events-heading">
-        <span className="events-label">EXPLORE / SHAiDS</span>
-
+        <span className="events-label">THE PULSE OF SHAIDS</span>
         <h1>
           SHAIDS <span>EVENTS</span>
         </h1>

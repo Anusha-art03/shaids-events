@@ -98,7 +98,7 @@ const categoryData = {
 
 export default function CategoryBento({
   category,
-  selectedYear = "2026-27",
+  selectedYear = "2025-26",
   onBack,
 }) {
   const data = categoryData[category];
@@ -134,7 +134,7 @@ export default function CategoryBento({
       </button>
 
       <header className="bento-header">
-        <span className="bento-eyebrow">SHAIDS EVENTS</span>
+        <span className="bento-eyebrow"></span>
         <h1>{data.title}</h1>
         <p>{data.subtitle}</p>
       </header>
