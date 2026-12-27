@@ -78,7 +78,7 @@ const categoryData = {
   },
 
   hackive: {
-    title: "HACKIVE",
+    title: "HACKHIVE",
     subtitle: "Think. Build. Innovate.",
     years: {
       "2026-27": [],

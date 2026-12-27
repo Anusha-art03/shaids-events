@@ -2106,3 +2106,30 @@
 .events-categories .event-row:hover::after {
   border-radius: 16px !important;
 }
+/* SMOOTH TOP & BOTTOM EDGE BLUR */
+
+.showcase-glass {
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    transparent 0%,
+    rgba(0, 0, 0, 0.15) 6%,
+    rgba(0, 0, 0, 0.6) 15%,
+    black 28%,
+    black 72%,
+    rgba(0, 0, 0, 0.6) 85%,
+    rgba(0, 0, 0, 0.15) 94%,
+    transparent 100%
+  );
+
+  mask-image: linear-gradient(
+    to bottom,
+    transparent 0%,
+    rgba(0, 0, 0, 0.15) 6%,
+    rgba(0, 0, 0, 0.6) 15%,
+    black 28%,
+    black 72%,
+    rgba(0, 0, 0, 0.6) 85%,
+    rgba(0, 0, 0, 0.15) 94%,
+    transparent 100%
+  );
+}

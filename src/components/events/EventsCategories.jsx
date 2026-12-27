@@ -91,7 +91,7 @@ const categories = [
   {
     id: "hackive",
     number: "05",
-    title: "HACKIVE",
+    title: "HACKHIVE",
     description: "Create. Collaborate. Innovate.",
 
     yearImages: {
@@ -467,7 +467,7 @@ const handleYearChange = (year) => {
       {/* HEADING */}
 
       <div className="events-heading">
-        <span className="events-label">THE PULSE OF SHAIDS</span>
+        
         <h1>
           SHAIDS <span>EVENTS</span>
         </h1>

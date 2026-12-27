@@ -10,103 +10,25 @@ const workshops = [
   {
     number: "01",
     folder: "DATA_ANALYTICS_SE",
-    date: "09 JAN",
-    year: "2026",
-    title: {
-      "2025-26": "EXPERT TALK ON AI HORIZONS",
-      "2026-27": "DATA ANALYTICS SESSION FOR SE",
-    },
-    media: {
-      "2025-26": [
-        "https://ik.imagekit.io/igsnxowfs/events/2025-26/Screenshot%202026-12-20%20020309.png",
-        "https://ik.imagekit.io/pcx4ccivi/WORKSHOPS%202025%2026/Expert%20Talk%20on%20AI%20Horizons_%20Exploring%20the_Future%20of%20Artificial%20Intelligence.mp4",
-        "https://ik.imagekit.io/igsnxowfs/events/2025-26/Screenshot%202026-12-20%20020329.png",
-        "https://ik.imagekit.io/igsnxowfs/events/2025-26/Screenshot%202026-12-20%20020321.png",
-      ],
-      "2026-27": [
-        "https://ik.imagekit.io/igsnxowfs/Events%202026/Big%20data/20260109_102019.jpg",
-        "https://ik.imagekit.io/1d7r3royk/WORKSHOPS%202026%2027/Hands%20on%20Workshop%20_%20Advanced%20Data_Analysis%20and%20Visualization%20using%20Python%20&_Power%20BI.mp4?updatedAt=1797760501579",
-        "https://ik.imagekit.io/igsnxowfs/Events%202026/Big%20data/20260109_110230.jpg",
-        "https://ik.imagekit.io/igsnxowfs/Events%202026/Big%20data/20260109_111116.jpg",
-        "https://ik.imagekit.io/igsnxowfs/Events%202026/Big%20data/20260109_110457(0).jpg",
-        "https://ik.imagekit.io/igsnxowfs/Events%202026/Big%20data/20260109_110115.jpg",
-      ],
-    },
+    date: {
+    "2025-26": "JUL",
+    "2026-27": "SEP",
   },
-
-  {
-    number: "02",
-    folder: "ML_LECTURE_TE",
-    date: "02 FEB",
-    year: "2026",
-    title: {
-      "2025-26": "TokenTech: Blockchain and itS Applications",
-      "2026-27": "ML LECTURE FOR TE",
-    },
-    media: {
-      "2025-26": [
-        "https://ik.imagekit.io/igsnxowfs/events/2025-26/Screenshot%202026-12-20%20015921.png",
-        "https://ik.imagekit.io/pcx4ccivi/WORKSHOPS%202025%2026/TokenTech%20_%20Blockchain%20and%20its_applications%20(1).mp4",
-        "https://ik.imagekit.io/igsnxowfs/events/2025-26/Screenshot%202026-12-20%20015843.png",
-      ],
-      "2026-27": [
-        "https://ik.imagekit.io/igsnxowfs/Events%202026/ML_Lecture%2026/GMC02022026_112814.jpg?updatedAt=1797272546071",
-        "https://ik.imagekit.io/1d7r3royk/WORKSHOPS%202026%2027/Mathematical%20Foundations%20for%20Machine_Learning.mp4?updatedAt=1797760498852",
-        "https://ik.imagekit.io/igsnxowfs/Events%202026/ML_Lecture%2026/GMC02022026_112627.jpg?updatedAt=1797272549058",
-        "https://ik.imagekit.io/igsnxowfs/Events%202026/ML_Lecture%2026/20260202_112050AMByGPSMapCamera.jpg",
-        "https://ik.imagekit.io/igsnxowfs/Events%202026/ML_Lecture%2026/20260202_113005AMByGPSMapCamera.jpg?updatedAt=1797272537652",
-        "https://ik.imagekit.io/igsnxowfs/Events%202026/ML_Lecture%2026/20260202_112054AMByGPSMapCamera.jpg?updatedAt=1797272545134",
-        "https://ik.imagekit.io/igsnxowfs/Events%202026/ML_Lecture%2026/GMC02022026_112602.jpg?updatedAt=1797272546114",
-      ],
-    },
+    year: {
+    "2025-26": "2025",
+    "2026-27": "2026",
   },
-
-  {
-    number: "03",
-    folder: "AI_SPARK_2026",
-    date: "02 APR",
-    year: "2026",
     title: {
-      "2025-26": "AI SPARK 2025",
-      "2026-27": "AI SPARK 2026",
+       "2025-26": "PROMPT ENGINEERING",
+       "2026-27": "BE BIG DATA ANALYTICS LECTURE 2026",
     },
     media: {
-      "2025-26": [
-        "https://ik.imagekit.io/igsnxowfs/events/2025-26/Screenshot%202026-12-20%20013854.png",
-        "https://ik.imagekit.io/pcx4ccivi/WORKSHOPS%202025%2026/AI%20spark.mp4",
-        "https://ik.imagekit.io/igsnxowfs/events/2025-26/Screenshot%202026-12-20%20013932.png",
-        "https://ik.imagekit.io/igsnxowfs/events/2025-26/Screenshot%202026-12-20%20013906.png",
-      ],
-      "2026-27": [
-        "https://ik.imagekit.io/igsnxowfs/Events%202026/Ai_Spark%2026/20260402_101947AMByGPSMapCamera.jpg?updatedAt=1797272504032",
-        "https://ik.imagekit.io/1d7r3royk/WORKSHOPS%202026%2027/AI%20SPARK%202026.mp4?updatedAt=1797760501310",
-        "https://ik.imagekit.io/igsnxowfs/Events%202026/Ai_Spark%2026/20260402_105745.jpg?updatedAt=1797272501906",
-        "https://ik.imagekit.io/igsnxowfs/Events%202026/Ai_Spark%2026/20260402_110623.jpg?updatedAt=1797272492257",
-        "https://ik.imagekit.io/igsnxowfs/Events%202026/Ai_Spark%2026/IMG-20260402-WA0029.jpg?updatedAt=1797272437518",
-        "https://ik.imagekit.io/igsnxowfs/Events%202026/Ai_Spark%2026/20260402_151906.jpg?updatedAt=1797272487586",
-        "https://ik.imagekit.io/igsnxowfs/Events%202026/Ai_Spark%2026/20260402_152501.jpg?updatedAt=1797272493753",
-        "https://ik.imagekit.io/igsnxowfs/Events%202026/Ai_Spark%2026/20260402_153548.jpg?updatedAt=1797272491553",
-        "https://ik.imagekit.io/igsnxowfs/Events%202026/Ai_Spark%2026/IMG20260402102047.jpg?updatedAt=1797272452972",
-        "https://ik.imagekit.io/igsnxowfs/Events%202026/Ai_Spark%2026/20260402_110110.jpg?updatedAt=1797272493195",
-      ],
-    },
-  },
-
-  {
-    number: "04",
-    folder: "BIG_DATA_ANALYTICS",
-    date: "02 SEP",
-    year: "2026",
-    title: {
-      "2025-26": "PROMPT ENGINEERING",
-      "2026-27": "BE BIG DATA ANALYTICS LECTURE 2026",
-    },
-    media: {
-      "2025-26": [
+     "2025-26": [
         "https://ik.imagekit.io/igsnxowfs/events/2025-26/Screenshot%202026-12-20%20015523.png",
         "https://ik.imagekit.io/pcx4ccivi/WORKSHOPS%202025%2026/prompt%20engineering.mp4",
         "https://ik.imagekit.io/igsnxowfs/events/2025-26/Screenshot%202026-12-20%20015507.png",
       ],
+       
       "2026-27": [
         "https://ik.imagekit.io/igsnxowfs/Events%202026/ai%20spark/20260902_21614PMByGPSMapCamera.jpg?updatedAt=1797705976931",
         "https://ik.imagekit.io/igsnxowfs/Events%202026/ai%20spark/20260902_23344PMByGPSMapCamera.jpg?updatedAt=1797705976385",
@@ -117,17 +39,130 @@ const workshops = [
     },
   },
 
+  {
+    number: "02",
+    folder: "ML_LECTURE_TE",
+   date: {
+    "2025-26": "AUG",
+    "2026-27": "SEP",
+  },
+    year: {
+    "2025-26": "2025",
+    "2026-27": "2026",
+  },
+    title: {
+      "2025-26": "TokenTech: Blockchain and itS Applications",
+       "2026-27": "TE ARCHIVE",
+    },
+    media: {
+      "2025-26": [
+        "https://ik.imagekit.io/igsnxowfs/events/2025-26/Screenshot%202026-12-20%20015921.png",
+        "https://ik.imagekit.io/pcx4ccivi/WORKSHOPS%202025%2026/TokenTech%20_%20Blockchain%20and%20its_applications%20(1).mp4",
+        "https://ik.imagekit.io/igsnxowfs/events/2025-26/Screenshot%202026-12-20%20015843.png",
+      ],
+      "2026-27": [
+      "https://ik.imagekit.io/igsnxowfs/Events%202026/TE%20archive/GMC03092026_122145%20(2).jpg?updatedAt=1797706392304",
+      "https://ik.imagekit.io/pcx4ccivi/WORKSHOPS%202025%2026/Aspire%20amd%20Achieve%20career%20guidance%20and%20consultancy%20__%20_explorepage%20_dmce%20_fyp%20_viral%20_trending%20(1).mp4",
+      "https://ik.imagekit.io/igsnxowfs/Events%202026/TE%20archive/GMC03092026_131857%20(2).jpg?updatedAt=1797706394153",
+      "https://ik.imagekit.io/igsnxowfs/Events%202026/TE%20archive/GMC03092026_132129%20(2).jpg?updatedAt=1797706394127",
+      "https://ik.imagekit.io/igsnxowfs/Events%202026/TE%20archive/20260903_122142PMByGPSMapCamera%20(1).jpg?updatedAt=1797706393250",
+      "https://ik.imagekit.io/igsnxowfs/Events%202026/TE%20archive/GMC03092026_131704%20(2).jpg?updatedAt=1797706393168",
+    ],
+    },
+  },
+
+ {
+  number: "03",
+  folder: "AI_SPARK_2026",
+  date: {
+  "2025-26": "JAN",
+  "2026-27": "APR",
+},
+  year: {
+    "2025-26": "2025",
+    "2026-27": "2026",
+  },
+  title: {
+   
+     "2025-26": "DATA ANALYTICS SESSION FOR SE",
+  },
+  media: {
+"2025-26": [
+  "https://ik.imagekit.io/igsnxowfs/Events%202026/Big%20data/20260109_102019.jpg",
+  "https://ik.imagekit.io/1d7r3royk/WORKSHOPS%202026%2027/Hands%20on%20Workshop%20_%20Advanced%20Data_Analysis%20and%20Visualization%20using%20Python%20&_Power%20BI.mp4?updatedAt=1797760501579",
+  "https://ik.imagekit.io/igsnxowfs/Events%202026/Big%20data/20260109_110230.jpg",
+  "https://ik.imagekit.io/igsnxowfs/Events%202026/Big%20data/20260109_111116.jpg",
+  "https://ik.imagekit.io/igsnxowfs/Events%202026/Big%20data/20260109_110457(0).jpg",
+  "https://ik.imagekit.io/igsnxowfs/Events%202026/Big%20data/20260109_110115.jpg",
+      ],
+    
+    "2026-27": [
+      "https://ik.imagekit.io/igsnxowfs/Events%202026/Ai_Spark%2026/20260402_101947AMByGPSMapCamera.jpg?updatedAt=1797272504032",
+      "https://ik.imagekit.io/1d7r3royk/WORKSHOPS%202026%2027/AI%20SPARK%202026.mp4?updatedAt=1797760501310",
+      "https://ik.imagekit.io/igsnxowfs/Events%202026/Ai_Spark%2026/20260402_105745.jpg?updatedAt=1797272501906",
+      "https://ik.imagekit.io/igsnxowfs/Events%202026/Ai_Spark%2026/20260402_110623.jpg?updatedAt=1797272492257",
+      "https://ik.imagekit.io/igsnxowfs/Events%202026/Ai_Spark%2026/IMG-20260402-WA0029.jpg?updatedAt=1797272437518",
+      "https://ik.imagekit.io/igsnxowfs/Events%202026/Ai_Spark%2026/20260402_151906.jpg?updatedAt=1797272487586",
+      "https://ik.imagekit.io/igsnxowfs/Events%202026/Ai_Spark%2026/20260402_152501.jpg?updatedAt=1797272493753",
+      "https://ik.imagekit.io/igsnxowfs/Events%202026/Ai_Spark%2026/20260402_153548.jpg?updatedAt=1797272491553",
+      "https://ik.imagekit.io/igsnxowfs/Events%202026/Ai_Spark%2026/IMG20260402102047.jpg?updatedAt=1797272452972",
+      "https://ik.imagekit.io/igsnxowfs/Events%202026/Ai_Spark%2026/20260402_110110.jpg?updatedAt=1797272493195",
+    ],
+  },
+},
+
+  {
+    number: "04",
+    folder: "BIG_DATA_ANALYTICS",
+    date: {
+    "2025-26": "FEB",
+    "2026-27": "SEP",
+  },
+    year: {
+    "2025-26": "2025",
+    "2026-27": "2026",
+  },
+    title: {
+      "2025-26":"ML FOR TE",
+      "2026-27": "BE BIG DATA ANALYTICS LECTURE 2026",
+    },
+    media: {
+    "2025-26":[
+
+  "https://ik.imagekit.io/igsnxowfs/Events%202026/ML_Lecture%2026/GMC02022026_112814.jpg?updatedAt=1797272546071",
+  "https://ik.imagekit.io/1d7r3royk/WORKSHOPS%202026%2027/Mathematical%20Foundations%20for%20Machine_Learning.mp4?updatedAt=1797760498852",
+  "https://ik.imagekit.io/igsnxowfs/Events%202026/ML_Lecture%2026/GMC02022026_112627.jpg?updatedAt=1797272549058",
+  "https://ik.imagekit.io/igsnxowfs/Events%202026/ML_Lecture%2026/20260202_112050AMByGPSMapCamera.jpg",
+  "https://ik.imagekit.io/igsnxowfs/Events%202026/ML_Lecture%2026/20260202_113005AMByGPSMapCamera.jpg?updatedAt=1797272537652",
+  "https://ik.imagekit.io/igsnxowfs/Events%202026/ML_Lecture%2026/20260202_112054AMByGPSMapCamera.jpg?updatedAt=1797272545134",
+  "https://ik.imagekit.io/igsnxowfs/Events%202026/ML_Lecture%2026/GMC02022026_112602.jpg?updatedAt=1797272546114",
+
+    ],
+    },
+  },
+
  {
   number: "05",
   folder: "TE_ARCHIVE_2026",
-  date: "03 SEP",
-  year: "2026",
+   data: {
+    "2025-26": "MAR",
+    "2026-27": "SEP",
+  },
+  year: {
+    "2025-26": "2025",
+    "2026-27": "2026",
+  },
   title: {
-    "2025-26": "TE ARCHIVE",
+    "2025-26": "EXPERT TALK ON AI HORIZONS",
     "2026-27": "TE ARCHIVE",
   },
   media: {
-    "2025-26": [],
+    "2025-26": [
+  "https://ik.imagekit.io/igsnxowfs/events/2025-26/Screenshot%202026-12-20%20020309.png",
+  "https://ik.imagekit.io/pcx4ccivi/WORKSHOPS%202025%2026/Expert%20Talk%20on%20AI%20Horizons_%20Exploring%20the_Future%20of%20Artificial%20Intelligence.mp4",
+  "https://ik.imagekit.io/igsnxowfs/events/2025-26/Screenshot%202026-12-20%20020329.png",
+  "https://ik.imagekit.io/igsnxowfs/events/2025-26/Screenshot%202026-12-20%20020321.png",
+],
     "2026-27": [
       "https://ik.imagekit.io/igsnxowfs/Events%202026/TE%20archive/GMC03092026_122145%20(2).jpg?updatedAt=1797706392304",
       "https://ik.imagekit.io/pcx4ccivi/WORKSHOPS%202025%2026/Aspire%20amd%20Achieve%20career%20guidance%20and%20consultancy%20__%20_explorepage%20_dmce%20_fyp%20_viral%20_trending%20(1).mp4",
@@ -142,27 +177,33 @@ const workshops = [
 {
   number: "06",
   folder: "CLOUD_AWS_26",
-  date: "30 SEP",
-  year: "2026",
+  date: {
+  "2025-26": "APR",
+    "2026-27": "SEP",
+  }, 
+  year:  {
+    "2025-26": "2026",
+   
+  },
   title: {
-    "2025-26": "GLOBAL EDGE : CRAFT YOUR FUTURE FROM CAMPUS TO CAREER",
-    "2026-27": "CLOUD AWS 26",
+    "2025-26": "AI SPARK 2026",
+    
   },
   media: {
     "2025-26": [
-      "https://ik.imagekit.io/igsnxowfs/events/2025-26/Screenshot%202026-12-20%20021014.png",
-      "https://ik.imagekit.io/pcx4ccivi/WORKSHOPS%202025%2026/Global%20Edge%20_%20Craft%20your%20future%20from_campus%20to%20career.mp4",
-      "https://ik.imagekit.io/igsnxowfs/events/2025-26/Screenshot%202026-12-20%20020955.png",
-      "https://ik.imagekit.io/igsnxowfs/events/2025-26/Screenshot%202026-12-20%20021023.png",
+        "https://ik.imagekit.io/igsnxowfs/Events%202026/Ai_Spark%2026/20260402_101947AMByGPSMapCamera.jpg?updatedAt=1797272504032",
+        "https://ik.imagekit.io/1d7r3royk/WORKSHOPS%202026%2027/AI%20SPARK%202026.mp4?updatedAt=1797760501310",
+        "https://ik.imagekit.io/igsnxowfs/Events%202026/Ai_Spark%2026/20260402_105745.jpg?updatedAt=1797272501906",
+        "https://ik.imagekit.io/igsnxowfs/Events%202026/Ai_Spark%2026/20260402_110623.jpg?updatedAt=1797272492257",
+        "https://ik.imagekit.io/igsnxowfs/Events%202026/Ai_Spark%2026/IMG-20260402-WA0029.jpg?updatedAt=1797272437518",
+        "https://ik.imagekit.io/igsnxowfs/Events%202026/Ai_Spark%2026/20260402_151906.jpg?updatedAt=1797272487586",
+        "https://ik.imagekit.io/igsnxowfs/Events%202026/Ai_Spark%2026/20260402_152501.jpg?updatedAt=1797272493753",
+        "https://ik.imagekit.io/igsnxowfs/Events%202026/Ai_Spark%2026/20260402_153548.jpg?updatedAt=1797272491553",
+        "https://ik.imagekit.io/igsnxowfs/Events%202026/Ai_Spark%2026/IMG20260402102047.jpg?updatedAt=1797272452972",
+        "https://ik.imagekit.io/igsnxowfs/Events%202026/Ai_Spark%2026/20260402_110110.jpg?updatedAt=1797272493195",
+      
     ],
-    "2026-27": [
-      "https://ik.imagekit.io/igsnxowfs/Events%202026/Cloud_AWS%2026/20260930_112051AMByGPSMapCamera%20(3).jpg?updatedAt=1797272545590",
-      "https://ik.imagekit.io/igsnxowfs/Events%202026/Cloud_AWS%2026/GMC30092026_111900%20(3).jpg?updatedAt=1797272549493",
-      "https://ik.imagekit.io/igsnxowfs/Events%202026/Cloud_AWS%2026/20260930_112623AMByGPSMapCamera%20(3).jpg?updatedAt=1797272544691",
-      "https://ik.imagekit.io/igsnxowfs/Events%202026/Cloud_AWS%2026/GMC30092026_111938%20(3).jpg?updatedAt=1797272550464",
-      "https://ik.imagekit.io/igsnxowfs/Events%202026/Cloud_AWS%2026/IMG_4802%20(3).JPG?updatedAt=1797272525558",
-      "https://ik.imagekit.io/igsnxowfs/Events%202026/Cloud_AWS%2026/20260930_120825PMByGPSMapCamera%20(3).jpg?updatedAt=1797272548927",
-    ],
+   
   },
 },
 ];
@@ -346,11 +387,17 @@ export default function EventTimeline({
           <div className="timeline-track">
 
             {workshops
-              .filter((event) =>
-                selectedYear === "2025-26"
-                  ? event.folder !== "TE_ARCHIVE_2026"
-                  : true
-              )
+              .filter((event) => {
+  if (selectedYear === "2026-27") {
+    return ["01", "02"].includes(event.number);
+  }
+
+  if (selectedYear === "2025-26") {
+    return Boolean(event.title?.[selectedYear]);
+  }
+
+  return true;
+})
               .map((event, index) => (
 
                 <article
@@ -387,22 +434,9 @@ export default function EventTimeline({
                   </button>
 
                   <span className="timeline-date">
-
-                    {selectedYear === "2025-26" ? (
-
-                      <small>2025</small>
-
-                    ) : (
-
-                      <>
-                        {event.date}
-                        <small>2026</small>
-                      </>
-
-                    )}
-
-                  </span>
-
+  {event.date?.[selectedYear]}
+  <small>{event.year?.[selectedYear]}</small>
+</span>
                   <div className="timeline-connector">
                     <span className="timeline-dot" />
                   </div>
