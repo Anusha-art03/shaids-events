@@ -144,7 +144,7 @@ const workshops = [
  {
   number: "05",
   folder: "TE_ARCHIVE_2026",
-   data: {
+   date: {
     "2025-26": "MAR",
     "2026-27": "SEP",
   },
