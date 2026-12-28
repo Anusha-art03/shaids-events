@@ -12,7 +12,7 @@ const workshops = [
     folder: "DATA_ANALYTICS_SE",
     date: {
     "2025-26": "JUL",
-    "2026-27": "SEP",
+    "2026-27": "2 SEP",
   },
     year: {
     "2025-26": "2025",
@@ -44,7 +44,7 @@ const workshops = [
     folder: "ML_LECTURE_TE",
    date: {
     "2025-26": "AUG",
-    "2026-27": "SEP",
+    "2026-27": "3 SEP",
   },
     year: {
     "2025-26": "2025",
