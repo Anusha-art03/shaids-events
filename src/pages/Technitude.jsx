@@ -86,7 +86,13 @@ const technitudeData = {
         image:
           "https://ik.imagekit.io/pcx4ccivi/Technitude.mp4",
       },
-      {id:2, size:"small", image:""}
+      {id:2, size:"small", image:"https://ik.imagekit.io/igsnxowfs/events/2025-26/technitude%202025%2026/WhatsApp%20Image%202026-12-28%20at%2011.22.01%20PM.jpeg"},
+      {id:3, size:"small", image:"https://ik.imagekit.io/igsnxowfs/events/2025-26/image_90330406.jpg"},
+      {id:4, size:"wide", image:"https://ik.imagekit.io/igsnxowfs/events/2025-26/Neon%20SHAiDS%20Display%20with%20Red%20Flower.png"},
+      {id:5, size:"small", image:"https://ik.imagekit.io/igsnxowfs/events/2025-26/image.jpg"},
+      {id:6, size:"small", image:"https://ik.imagekit.io/igsnxowfs/events/2025-26/image_c5bce6f0.jpg"},
+      {id:7, size:"small", image:"https://ik.imagekit.io/igsnxowfs/events/2025-26/technitude%202025%2026/WhatsApp%20Image%202026-12-28%20at%2011.23.44%20PM.jpeg"},
+      {id:8, size:"small", image:"https://ik.imagekit.io/igsnxowfs/events/2025-26/WhatsApp%20Image%202026-12-28%20at%2011.21.35%20PM.jpeg"},
     ],
   },
 };
@@ -181,12 +187,12 @@ export default function Technitude({
 
               ) : (
 
-                <img
-                  src={item.image}
-                  alt={item.title}
-                  loading="lazy"
-                />
-
+            <img
+  className={`technitude-image ${item.size}`}
+  src={item.image}
+  alt={item.title}
+  loading="lazy"
+/>
               )}
 
             </article>

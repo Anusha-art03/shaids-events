@@ -31,7 +31,7 @@ const categories = [
       ],
 
       "2025-26": [
-        "https://ik.imagekit.io/igsnxowfs/events/2025-26/Screenshot%202026-12-19%20000632.png?updatedAt=1797619017254",
+        "https://ik.imagekit.io/igsnxowfs/events/2025-26/image_c5bce6f0.jpg?updatedAt=1798483603403",
         
       ],
     },
